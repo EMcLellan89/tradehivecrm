@@ -1,0 +1,18 @@
+# TradeHive — Full Product Knowledge
+Source: MPS master product knowledge, December 22, 2026.
+
+TradeHive is the trade edition of 1Hub, the CRM built and owned by My Pipeline Solutions (Pepperell, MA; 978-862-7260; erica@mypipelinesolutions.com). The same core comes pre-built with the pack for the customer's trade. Live for roofing; packs are built per home-service trade. Contractors anywhere in the United States.
+
+Plans:
+- Solo (1 seat)
+- Starter (5 seats)
+- Pro (10 seats)
+- Growth (20 seats)
+- Franchise HQ (10 seats)
+- Franchise Location (5 seats per location)
+- Enterprise (20 seats per location): custom build quoted per project.
+Annual billing is pay-11-get-12. Free trial: 14 days. Current pricing is on the website: https://tradehivecrm.com/
+
+Inside TradeHive: phone and power dialer with calls recorded and transcribed into notes; every missed call logged with follow-up attached, and MPS's FrontDesk AI receptionist (a virtual receptionist / answering service) can answer, take messages and book jobs while the crew is on a roof; Speak-Easy ("Talk to Amy") included in Pro and Growth (an add-on on Solo/Starter); AuditHub (a switch that charges 30% of verified savings) and Permit Radar (a switch) on Pro tiers and up. Town Grapevine comes free with TradeHive Pro or Growth — the marketplace feeds the CRM with leads.
+
+Also from MPS: Database Reactivation — a one-time campaign to a contractor's old customer list (past customers who never bought or went quiet); bookkeeping and tax-document organization on the 1Hub CPA side; free business calculators; and AI Blogger, blog posts written for the business.
